@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="[http://www.thymeleaf.org](http://www.thymeleaf.org)">
+<body>
+<h1>Dashboard Quản Trị</h1>
+<h3 style="color: green;">Tổng Doanh Thu: <span th:text="${totalRevenue}"></span> VNĐ</h3>
+
+<h3>Top 5 Sản phẩm bán chạy nhất</h3>
+<table border="1">
+    <tr>
+        <th>Tên Sản Phẩm</th>
+        <th>Tổng Số Lượng Đã Bán</th>
+    </tr>
+    <tr th:each="row : ${topProducts}">
+        <td th:text="${row[0].name}"></td>
+        <td th:text="${row[1]}"></td>
+    </tr>
+</table>
+</body>
+</html>

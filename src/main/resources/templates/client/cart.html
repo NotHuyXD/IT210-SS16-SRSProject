@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="[http://www.thymeleaf.org](http://www.thymeleaf.org)">
+<body>
+<h1>Giỏ Hàng Của Bạn</h1>
+
+<h3 th:if="${errorMessage}" th:text="${errorMessage}" style="color: red;"></h3>
+
+<form th:action="@{/cart/checkout}" method="post">
+    <label>Họ Tên:</label> <input type="text" name="customerName" required><br>
+    <label>Địa Chỉ:</label> <input type="text" name="address" required><br>
+    <button type="submit">Xác nhận đặt hàng</button>
+</form>
+</body>
+</html>
